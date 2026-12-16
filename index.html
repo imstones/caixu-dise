@@ -146,7 +146,7 @@ async function makeCard(joint){
    const x=320+i*440;
    g.fillStyle=v.color;g.fillRect(x-203,772,406,26);
    label(fullName(v.place),x,855,34);
-   label(v.name+'   50%',x,914,36);
+   label(v.name,x,914,36);
   });
   label(l1,540,1010,41);label(l2,540,1074,41);
   filename='地色_'+one.place+'与'+two.place+'_'+duo+'_'+rel;
@@ -286,7 +286,7 @@ function review(){
  people.forEach((v,i)=>{
   const btn=$('person'+i),hex=document.createElement('em');
   btn.querySelector('i').style.background=v.color;
-  hex.textContent=v.color+'　/　50%';
+  hex.textContent=v.color;
   btn.querySelector('span').replaceChildren(v.place+' · '+v.name,hex);
  });
  $('name').textContent='相遇色谱';$('code').textContent=people.map(v=>v.place).join('　×　');
