@@ -227,7 +227,7 @@ function start(){
  $('start').hidden=false;$('step').hidden=true;$('pair').hidden=true;
  $('solo').setAttribute('aria-pressed',!dual);$('double').setAttribute('aria-pressed',dual);
  $('prompt').textContent=dual?(turn?'换你了，你从哪里来？':'第一位，你从哪里来？'):'你的人生，从什么颜色开始？';
- $('hint').textContent=dual?(turn?'选第二个人的出生地，再选一段记忆。':'两人共用一台手机，先选第一人的出生地。'):'选出生地，再选一段记忆。';
+ $('hint').textContent=dual?(turn?'选第二个人的出生地，再选一段记忆。':''):'选出生地，再选一段记忆。';
  $('editFirst').hidden=!dual||!turn;
  const first=turn&&people[0];
  $('name').textContent=first?first.name:dual?'山海相逢':'山河入色';
